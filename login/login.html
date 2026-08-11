@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre por aqui ;)</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="../global.css">
+</head>
+<!-- Navegação: Link de retorno para a index.html (Home).
+Imagem: Uma imagem ilustrativa no topo ou ao lado do formulário.
+Formulário (<form>):
+Campo de e-mail (<input type="email">)
+Campo de senha (<input type="password">)
+Botão de envio (<button> ou <input type="submit">) -->
+
+<body>
+    <header>
+        <nav>
+            <a href="../index.html"><button class="bot_nav" type="button">Home</button></a>
+        </nav>
+
+        <h1>LOGIN</h1>
+
+    </header>
+
+    <main>
+        <section id="image">
+            <img width="600" src="../assets/entrar.png" alt="imagem login">
+        </section>
+
+        <section id="form_log">
+            <form action="../index.html">
+                <p>Entre com email:</p>
+                <input class="inp_dat" required type="email" placeholder="Coloque seu email" maxlength="200">
+                <p>Senha:</p>
+                <input class="inp_dat" required type="password" placeholder="Coloque sua senha" minlength="10">
+                <button id="but_buy" type="submit">Olá, seja bem-vindo de volta (n_n)</button>
+            </form>
+
+            <nav id="nav">
+                <a href="../troca_senha/troca_senha.html"><button class="bot_nav" type="button">Esqueceu a Senha? Troque
+                        aqui</button></a>
+                <a href="../cadastro/cadastro.html"><button class="bot_nav" type="button">Não tem cadastro? Cadastre-se
+                        aqui</button></a>
+            </nav>
+
+        </section>
+    </main>
+
+    <footer>
+        <div id="frase">
+            Entre no seu perfil para realizar suas compras!
+        </div>
+    </footer>
+
+</body>
+
+</html>

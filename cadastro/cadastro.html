@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro para hora do chá (u_u)</title>
+    <link rel="stylesheet" href="cadastro.css">
+    <link rel="stylesheet" href="../global.css">
+</head>
+
+<body>
+    <section id="hd_nv">
+        <header>
+            <img width="500" src="../assets/cadastro.png" alt="imagem cadastro">
+            <h1>CADASTRO</h1>
+        </header>
+        <!-- Criou-se a navegação com link de retorno para login.html. -->
+        <nav id="nav">
+            <a href="../login/login.html"><button class="bot_nav" type="button"> Tem cadastro? Aqui é o login
+                    |¬|</button></a>
+        </nav>
+    </section>
+    <br>
+    <hr>
+    <br>
+    <!-- Fez-se o <form> com campos obrigatórios <required> utilizando-se 
+        dos tipos de inputs adequados (text, email, password, date, etc.) para preencher:
+         Nome completo, E-mail, Senha, Confirmar senha, RG, CPF, 
+         Endereço, CEP, Cidade, Estado, País e Data de nascimento -->
+
+    <main>
+        <form action="../index.html" onsubmit="alert('Seu cadastro foi efetuado :)')">
+            <section class="cad_log">
+                <p>Nos conte seu nome:</p>
+                <input class="inp_dat" required type="text" placeholder="Nome Completo" maxlength="200">
+                <p>Coloque seu melhor email:</p>
+                <input class="inp_dat" required type="email" placeholder="Seu email aqui" maxlength="200">
+                <p>Crie sua senha com no mínimo 10 caracteres:</p>
+                <input class="inp_dat" required type="password" placeholder="Crie sua senha com no mínimo 10 caracteres"
+                    minlength="10">
+                <p>Confirme sua senha:</p>
+                <input class="inp_dat" required type="password" placeholder="Confirmando Senha" minlength="10">
+            </section>
+            <section class="cad_log">
+                <p>Informe seu RG:</p>
+                <input class="inp_dat" required type="text" placeholder="RG com Dígito" minlength="9">
+                <p>Informe seu CPF:</p>
+                <input class="inp_dat" required type="text" placeholder="CPF completo" minlength="11">
+                <p>Informe seu CEP:</p>
+                <input class="inp_dat" required type="text" placeholder="Código Postal aqui" minlength="8"
+                    maxlength="8">
+                <p>Coloque seu Endereço:</p>
+                <input class="inp_dat" required type="text" placeholder="Seu endereço com número" maxlength="200">
+            </section>
+            <section class="cad_log">
+                <p>Sua Cidade:</p>
+                <input class="inp_dat" required type="text" placeholder="Sua Cidade" maxlength="200">
+                <p>Estado:</p>
+                <input class="inp_dat" required type="text" placeholder="Seu Estado" maxlength="200">
+                <p>País:</p>
+                <input class="inp_dat" required type="text" placeholder="Seu País" maxlength="200">
+                <p>Nos conte sua data de nascimento:</p>
+                <input class="inp_dat" required type="date" placeholder="Data de Nascimento" minlength="8"
+                    maxlength="8">
+                <button id="but_buy" type="submit">Envie o Cadastro</button>
+            </section>
+        </form>
+    </main>
+
+    <footer>
+        <div id="frase">
+            Muito Obrigada pelo seu cadastro!
+        </div>
+    </footer>
+
+</body>
+
+</html>
