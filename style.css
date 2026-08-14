@@ -1,49 +1,33 @@
-#header_e_navegation {
+#head_nav {
+    background-image: url(./assets/xic_bisc.jpg);
+    height: 700px;
     display: flex;
-    flex-direction: column-reverse;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+#navegation {
+    background-color: rgb(200, 209, 217);
+    height: 70px;
+    border-radius: 15px;
+    display: flex;
     align-items: center;
-    text-align: center;
-    font-weight: 900;
+    padding: 15px;
+    font-weight: 700;
 }
 
-.navegation {
-    display: flex;
-    flex-wrap: wrap-reverse;
-    flex-direction: column-reverse;
-    align-self: flex-start;
-}
-
-#images_fundo {
-    display: flex;
-
-}
-
-
-#outro_fundo {
-    background-image: url('./assets/index.png');
-    height: 320px;
-    width: 660px;
-    border-radius: 10px;
-    display: flex;
-}
-
-#antes_prateleira {
-    background-color: aliceblue;
-    height: 200px;
-    width: 100%;
-    text-align: center;
-    font-size: 30px;
-    font-weight: 900;
-    gap: 25px;
-    padding: 12px;
+#but_cha {
+    gap: 20px;
     display: flex;
     flex-direction: column;
+
 }
 
 #button_tea {
     border-radius: 12px;
     border: none;
-    background-color: rgb(200, 209, 217);
+    background-color: aliceblue;
     height: 100px;
     width: 300px;
     font-weight: 900;
@@ -52,10 +36,32 @@
 
 }
 
+#outro_fundo {
+    background-image: url('./assets/index.png');
+    height: 320px;
+    width: 660px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 900;
+    padding: 30px;
+}
+
+
+#antes_prateleira {
+    text-align: center;
+    gap: 15px;
+}
+
 .prateleira {
     gap: 20px;
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: space-evenly;
     padding: 30px;
@@ -63,7 +69,6 @@
 
 .itens_prateleira {
     text-align: center;
-    background-color: rgb(200, 209, 217);
     padding: 30px;
 }
 
@@ -77,16 +82,6 @@
     font-weight: 900;
 }
 
-
-#xic_bisc {
-    background-image: url('./assets/xic_bisc.avif');
-    border-radius: 20px;
-    width: 650px;
-    height: 493px;
-    gap: 20px;
-    padding: 12px;
-}
-
 footer {
-    height: 600px;
+    font-weight: 900;
 }
