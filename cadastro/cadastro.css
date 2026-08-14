@@ -1,10 +1,5 @@
 
-#hd_nv {
-    display: flex;
-    flex-direction: column-reverse;
-    align-items: center;
-    text-align: center;
-}
+
 
 #nav {
     display: flex;
